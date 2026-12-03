@@ -1,0 +1,39 @@
+import type { DocType } from "@/lib/docs/types";
+
+export interface GeneratorMeta {
+  type: DocType; path: string; name: string; title: string; description: string; h1: string; intro: string;
+  include: string[]; steps: string[]; tips: { h: string; p: string }[]; faqs: { q: string; a: string }[]; related: { href: string; label: string }[];
+}
+
+export const generators: Record<DocType, GeneratorMeta> = {
+  invoice: {
+    type: "invoice", path: "/invoice-generator", name: "Invoice Generator",
+    title: "Free Invoice Generator: PDF & Print, No Login", description: "Create a professional invoice free online. Add your logo, items, tax and discounts, then download a PDF or print. No account, no login, nothing uploaded.",
+    h1: "Free invoice generator", intro: "Fill in the form, watch the live preview update, then download a PDF or print it. No account, no payment, and nothing leaves your browser.",
+    include: ["A unique invoice number and the issue and due dates", "Your business name, contact details and tax or VAT number", "Your customer’s name and billing details", "A clear line for each product or service with quantity and unit price", "Discounts and tax, with the total and the amount still due", "Payment terms and how to pay"],
+    steps: ["Pick one of five templates and upload your logo (optional).", "Enter your details and your customer’s details.", "Add the items you are billing, with quantity, price, discount and tax.", "Check the live preview, then download the PDF or print it."],
+    tips: [{ h: "Use a consistent invoice number", p: "A format such as INV-2026-0001 keeps your records easy to search. Never reuse a number. Our invoice numbering guide explains why." }, { h: "State a due date, not just “Net 30”", p: "A calendar date is easier for your customer’s accounts team to schedule and leaves little room for dispute." }, { h: "Check local requirements", p: "Tax invoices must contain specific details in many countries. This tool gives you a clean, accurate document but does not guarantee compliance with any country’s rules. Ask a local adviser." }],
+    faqs: [{ q: "Is the invoice generator really free?", a: "Yes. There is no account, no watermark added by us and no payment step." }, { q: "Are my invoice details uploaded?", a: "No. Everything is processed in your browser. Drafts you choose to save are stored only on your device." }, { q: "Can I add my logo?", a: "Yes. Upload a PNG, JPG or WebP file. It is resized on your device, appears in the preview, the PDF and when printing." }, { q: "Can I use non-English names in the PDF?", a: "The downloaded PDF supports Latin characters. For Arabic, Urdu, Chinese and other scripts, use Print and choose “Save as PDF”, which keeps every character." }, { q: "Can I save my invoice?", a: "You can save drafts in your browser and export them as a JSON backup. They are not synced between devices." }],
+    related: [{ href: "/quotation-maker", label: "Quotation maker" }, { href: "/receipt-maker", label: "Receipt maker" }, { href: "/tools/invoice-tax-calculator", label: "Invoice tax calculator" }, { href: "/blog/how-to-create-a-professional-business-invoice", label: "Guide: create a professional invoice" }, { href: "/blog/invoice-numbering-best-practices", label: "Guide: invoice numbering" }],
+  },
+  quotation: {
+    type: "quotation", path: "/quotation-maker", name: "Quotation Maker",
+    title: "Free Quotation Maker: Create a Quote PDF Online", description: "Create a professional quotation or price estimate free. Add your logo, items, discounts and tax, set a valid-until date, then download a PDF or print. No login.",
+    h1: "Free quotation maker", intro: "Prepare a clear price quotation for a customer in minutes. Choose a template, add your items and a valid-until date, then download or print it.",
+    include: ["A quotation number, issue date and valid-until date", "Your business details and logo", "The customer’s details", "Itemised prices with discounts and tax", "The total and any terms, delivery or payment conditions", "Notes about what is and is not included"],
+    steps: ["Choose a template and add your logo.", "Enter your details and the customer’s details.", "List each item with quantity and price, and set a valid-until date.", "Review the preview, then download the PDF or print."],
+    tips: [{ h: "Set a validity period", p: "Prices change. A valid-until date protects you if a customer takes weeks to decide." }, { h: "Be specific about scope", p: "List what is included and what is not. Most quote disputes come from unclear scope, not from the price." }, { h: "Turn accepted quotes into invoices", p: "When the customer agrees, copy the same items into the invoice generator so the numbers match exactly." }],
+    faqs: [{ q: "What is the difference between a quotation and an invoice?", a: "A quotation is an offer of a price before work is agreed. An invoice is a request for payment after, or as, the work is delivered." }, { q: "Is a quotation legally binding?", a: "That depends on your country and on the terms you state. Add clear terms and ask a local adviser if the amount is significant." }, { q: "Is my data uploaded?", a: "No. The quotation is built in your browser and never sent to a server." }, { q: "Can I add my logo and change templates?", a: "Yes. All five templates support your logo and you can switch instantly." }],
+    related: [{ href: "/invoice-generator", label: "Invoice generator" }, { href: "/receipt-maker", label: "Receipt maker" }, { href: "/tools/freelance-project-rate-calculator", label: "Freelance project rate calculator" }, { href: "/tools/markup-calculator", label: "Markup calculator" }],
+  },
+  receipt: {
+    type: "receipt", path: "/receipt-maker", name: "Receipt Maker",
+    title: "Free Receipt Generator: Payment Receipt PDF", description: "Create a payment receipt free online with your logo, payment method and amount received. Download a PDF or print instantly. No account or login required.",
+    h1: "Free receipt generator", intro: "Create a payment receipt that shows who paid, how much, when and how. Add your logo, then download a PDF or print it. Nothing is uploaded.",
+    include: ["A receipt number and the payment date", "Your business details and logo", "Who the payment was received from", "The amount received and the payment method", "A short description of what the payment was for", "An optional reference such as an invoice or transaction number"],
+    steps: ["Choose a template and add your logo.", "Enter your details and who paid.", "Enter the amount, the date, the method and what it was for.", "Download the PDF or print the receipt."],
+    tips: [{ h: "Match the receipt to the invoice", p: "Put the invoice number in the reference field so the payment can be traced back easily." }, { h: "Record the method", p: "Cash, transfer or card: noting the method helps when you reconcile your bank statement later." }, { h: "Keep your copies", p: "Save a draft or export a backup so you can find the receipt again. Data stays on your device only." }],
+    faqs: [{ q: "What is a receipt for?", a: "A receipt confirms that a payment was received. It is proof of payment for the person who paid and a record for the person who was paid." }, { q: "Is a receipt the same as an invoice?", a: "No. An invoice asks for payment. A receipt confirms payment has been made." }, { q: "Is my information sent anywhere?", a: "No. Receipts are created in your browser and are not uploaded." }, { q: "Can I print the receipt?", a: "Yes. Use the Print button, or download the PDF and print it." }],
+    related: [{ href: "/invoice-generator", label: "Invoice generator" }, { href: "/quotation-maker", label: "Quotation maker" }, { href: "/blog/financial-record-keeping", label: "Guide: financial record keeping" }],
+  },
+};

@@ -1,0 +1,188 @@
+import type { Article } from "./articles";
+
+const D = "2026-11-29";
+const L = (href: string, label: string) => ({ href, label });
+
+export const moreArticles: Article[] = [
+  {
+    slug: "invoice-payment-terms-explained", category: "Invoicing Guides", published: D,
+    title: "Invoice Payment Terms Explained",
+    description: "What “Net 14”, “Net 30” and “due on receipt” mean, how to choose payment terms, and how to word them so customers know exactly when to pay.",
+    intro: "Payment terms tell a customer when and how an invoice must be paid. Vague or missing terms are one of the most common reasons invoices are paid late. This guide explains the common terms and how to choose between them.",
+    sections: [
+      { h2: "Common payment terms", ul: ["Due on receipt: payment is expected as soon as the invoice is received.", "Net 7, Net 14, Net 30: payment is due that many days after the invoice date.", "End of month (EOM): payment is due at the end of the month in which the invoice is issued.", "Deposit or milestone terms: part of the price is due up front or at agreed stages."] },
+      { h2: "How to choose", p: ["Shorter terms improve your cash flow but may be less acceptable to large customers whose accounts teams pay on fixed cycles. Many freelancers use Net 14 for small projects and require a deposit for larger ones."], h3: [
+        { title: "Example", p: "A 3,000 project could be invoiced as 1,000 deposit due on receipt, 1,000 at the midpoint (Net 7) and 1,000 on delivery (Net 14). The customer sees three clear dates instead of one large unknown." }] },
+      { h2: "How to word them", ol: ["State the due date as a calendar date, not only “Net 30”.", "Say how to pay and where to send remittance details.", "State any late-payment fee only if you have agreed it in advance and it is lawful where you operate.", "Repeat the terms in your contract or quote so they are agreed before work starts."] },
+      { h2: "Check local rules", p: ["Some countries limit contractual payment periods or give statutory late-payment rights in business-to-business trade. Ask a local adviser rather than assuming your terms are enforceable."] },
+    ],
+    conclusion: "Clear terms, a specific due date and agreement in advance do more for on-time payment than reminders after the fact. Put the terms on every invoice and in every quote.",
+    references: [], related: [L("/blog/how-to-create-a-professional-business-invoice", "How to create a professional invoice"), L("/blog/common-invoicing-mistakes", "Common invoicing mistakes"), L("/tools/invoice-tax-calculator", "Invoice tax calculator")],
+  },
+  {
+    slug: "how-freelancers-manage-invoices", category: "Freelancer Finance", published: D,
+    title: "How Freelancers Manage Invoices",
+    description: "A simple workflow for freelancers: quoting, invoicing, following up and recording payments without losing track of who owes what.",
+    intro: "Freelancers act as salesperson, delivery team and accounts department at once. The goal of an invoice workflow is to make the accounts part take minutes, not hours. Here is a lightweight process you can adopt immediately.",
+    sections: [
+      { h2: "Agree before you start", p: ["Put scope, price, payment terms and any deposit in a written quote or contract. A client who has agreed to a 30% deposit and Net 14 terms in writing rarely disputes them later."] },
+      { h2: "A repeatable workflow", ol: ["Quote and agree terms in writing.", "Invoice the deposit (if any) before starting.", "Invoice on the agreed milestone or on delivery, the same day.", "Log the invoice with its number, amount, currency and due date.", "Follow up the day after the due date, politely and in writing.", "Record the payment when it arrives and mark the invoice paid."] },
+      { h2: "Keep one source of truth", p: ["A spreadsheet is enough to start: invoice number, client, date, due date, amount, currency, status. The risk is not the tool but having invoices tracked in several places. Pick one and update it the same day events happen."] },
+      { h2: "Handling international clients", p: ["Invoice in a currency your client can pay easily and state it clearly. Agree who bears bank or transfer fees. Record the exchange rate you actually received when the money lands, because it can differ from the rate on the invoice date."] },
+      { h2: "Example week", p: ["Monday: send invoice 2026-014 for 1,200, due in 14 days. Friday of week two: check the list for invoices due. Day after due date: one friendly reminder with the invoice attached."] },
+    ],
+    conclusion: "A consistent routine beats a clever tool. Quote clearly, invoice promptly, follow up on a schedule and record everything in one place. The free invoice generator can produce each invoice in minutes.",
+    references: [], related: [L("/invoice-generator", "Free invoice generator"), L("/freelancer-invoice-software", "Freelancer invoicing"), L("/blog/freelancer-bookkeeping-basics", "Freelancer bookkeeping basics")],
+  },
+  {
+    slug: "cash-flow-management-for-small-businesses", category: "Small Business Finance", published: D,
+    title: "Cash Flow Management for Small Businesses",
+    description: "Understand the difference between profit and cash, forecast the next 13 weeks, and use simple habits to avoid cash shortages.",
+    intro: "A business can be profitable on paper and still run out of cash. Cash flow is the timing of money coming in and going out. Managing it means knowing, in advance, when a shortage is likely and doing something about it early.",
+    sections: [
+      { h2: "Profit is not cash", p: ["You may invoice 10,000 in March and be paid in May, while your costs for March are paid in March. Your profit is positive, but your bank balance is not."] },
+      { h2: "Build a simple forecast", ol: ["List your opening cash balance.", "Week by week, list cash you expect to receive, based on invoice due dates and realistic payment habits of each customer.", "List cash you must pay: payroll, rent, suppliers, tax payments, loan repayments.", "Subtract to get the closing balance for each week and carry it forward.", "Look for any week that goes negative."], h3: [
+        { title: "Example", p: "Opening 4,000. Week 1: receipts 0, payments 2,500 gives 1,500. Week 2: receipts 1,000, payments 2,000 gives 500. Week 3: receipts 0, payments 1,200 gives −700. Week 3 needs action now, not in week 3." }] },
+      { h2: "Ways to improve cash flow", ul: ["Invoice immediately and use shorter terms or deposits", "Send reminders before and after due dates", "Negotiate longer terms with suppliers where possible", "Keep a cash buffer sized to a few weeks of fixed costs", "Delay discretionary spending when the forecast turns negative"] },
+      { h2: "Review regularly", p: ["Update the forecast weekly. Compare what you predicted with what happened, and adjust your assumptions about how late each customer typically pays."] },
+    ],
+    conclusion: "Cash flow management is a habit of looking ahead. A weekly forecast of receipts and payments gives you time to act. Try the break-even and budget calculators to understand your baseline costs.",
+    references: [], related: [L("/tools/break-even-calculator", "Break-even calculator"), L("/tools/business-budget-calculator", "Business budget calculator"), L("/blog/profit-and-revenue-basics", "Profit and revenue basics")],
+  },
+  {
+    slug: "international-invoicing-guide", category: "International Payments", published: D,
+    title: "A Practical Guide to International Invoicing",
+    description: "What changes when you invoice customers in another country: currency, tax, language, payment method and records.",
+    intro: "Invoicing across borders adds a few variables: a different currency, different tax rules, different payment methods and sometimes a different language. None of them is difficult on its own, but each needs a decision before you send the first invoice.",
+    sections: [
+      { h2: "1. Decide the currency", p: ["Invoice in the currency that makes payment easiest for the customer, or in your own currency if they are comfortable with it. State the currency code (such as USD or EUR) rather than only a symbol."] },
+      { h2: "2. Understand tax treatment", p: ["Whether you must charge VAT, GST or sales tax on a cross-border sale depends on both countries’ rules, what you sell, and whether the customer is a business. This is an area where professional advice is worth paying for. Do not copy another country’s invoice format and assume it applies to you."] },
+      { h2: "3. Agree the payment method and fees", ul: ["Bank transfer: check who pays intermediary and receiving fees", "Card or online payment services: fees and availability vary by country", "Local methods: some markets prefer local transfers over international ones"] },
+      { h2: "4. Be clear on dates and formats", p: ["Write dates unambiguously, for example 5 March 2026 rather than 05/03/26, which means different things in different countries. Use your customer’s legal name and, where relevant, their tax number."] },
+      { h2: "5. Keep records", p: ["Store the invoice, the contract and the payment confirmation. Note the exchange rate on the day you were paid if you convert to your own currency for your books."], h3: [
+        { title: "Example", p: "A designer in Pakistan invoices a UK client 800 GBP. The client pays; the designer’s bank converts to PKR at that day’s rate. The books show 800 GBP as the invoiced amount and the PKR received as the converted amount, each with its date." }] },
+    ],
+    conclusion: "Decide currency, tax treatment, payment method and record-keeping before you invoice. The currency conversion calculator, with a rate you enter yourself, helps estimate what you will receive.",
+    references: [], related: [L("/blog/multi-currency-invoicing", "Multi-currency invoicing"), L("/multi-currency-management", "Multi-currency management"), L("/tools/currency-conversion-calculator", "Currency conversion calculator")],
+  },
+  {
+    slug: "multi-currency-invoicing", category: "Multi-Currency Management", published: D,
+    title: "Multi-Currency Invoicing: How to Do It Without Confusion",
+    description: "How to invoice in more than one currency, record exchange rates properly and avoid mixing amounts in your reports.",
+    intro: "Invoicing in several currencies is normal for businesses with international customers. The main risk is not the arithmetic; it is losing track of which amount is in which currency. A few rules prevent most problems.",
+    sections: [
+      { h2: "Rule 1: keep the original amount", p: ["The amount on the invoice is the legal and commercial record. Never overwrite it with a converted number. If you need a converted value for reporting, store it separately with the rate and date."] },
+      { h2: "Rule 2: record the rate and its source", p: ["Exchange rates move daily. Write down the rate you used, where it came from (your bank, payment provider or a published source) and the date. A conversion without a date is not reproducible."] },
+      { h2: "Rule 3: never add different currencies together", p: ["500 EUR plus 500 USD is not 1,000 of anything. Sum each currency separately, or convert each to a reporting currency first using documented rates."] },
+      { h2: "Gains and losses", p: ["If you invoice in EUR but your books are in USD, the USD value at invoice date and at payment date will differ. The difference is an exchange gain or loss. How it is treated for tax and accounting depends on your jurisdiction."], h3: [
+        { title: "Example", p: "Invoice: 1,000 EUR when 1 EUR = 1.08 USD, so 1,080 USD. Paid when 1 EUR = 1.05 USD, so 1,050 USD received. The 30 USD difference is an exchange loss, recorded separately from revenue." }] },
+      { h2: "Choosing a reporting currency", p: ["Pick one base currency for management reports, usually the one in which you pay most costs. Convert other currencies into it using clearly labelled rates."] },
+    ],
+    conclusion: "Preserve originals, document rates and never mix currencies in totals. FinoraFlow’s currency tool is a manual-rate calculator: you enter the rate, and it does the arithmetic.",
+    references: [], related: [L("/tools/currency-conversion-calculator", "Currency conversion calculator"), L("/blog/international-invoicing-guide", "International invoicing guide"), L("/multi-currency-management", "Multi-currency management")],
+  },
+  {
+    slug: "invoice-numbering-best-practices", category: "Invoicing Guides", published: D,
+    title: "Invoice Numbering Best Practices",
+    description: "How to design an invoice numbering system that is unique, sequential, easy to search and ready for audits.",
+    intro: "Invoice numbers look trivial until you have to find one, explain a gap or reconcile a year of payments. A good system is unique, predictable and easy to read.",
+    sections: [
+      { h2: "What makes a good number", ul: ["Unique: no two invoices share a number", "Sequential: each new number is higher than the last", "Readable: a person can tell roughly when it was issued", "Stable: the format does not change mid-year without reason"] },
+      { h2: "Popular formats", ul: ["INV-0001, INV-0002: simple running count", "2026-0001: year plus count, restarting each year", "CLIENT-2026-003: includes a client code, useful for agencies"], p: ["Pad numbers with zeros (0001 not 1) so they sort correctly in lists and spreadsheets."] },
+      { h2: "Handling mistakes", p: ["Do not delete an issued invoice and reuse its number. If an invoice is wrong, cancel it, keep it on record and issue a credit note or a new invoice with a new number, following the rules in your country."] },
+      { h2: "Example", p: ["A consultant uses INV-2026-0001 onwards. In March she has issued 14 invoices, so the next is INV-2026-0015. Next January the sequence restarts at INV-2027-0001, and the year in the number keeps old and new invoices clearly apart."] },
+      { h2: "Check legal requirements", p: ["Some countries require unbroken sequential numbering on tax invoices. Confirm what applies to you."] },
+    ],
+    conclusion: "Choose a format once, keep it sequential and never reuse numbers. The invoice number generator shows what the next numbers will look like for your chosen format.",
+    references: [], related: [L("/tools/invoice-number-generator", "Invoice number generator"), L("/blog/common-invoicing-mistakes", "Common invoicing mistakes"), L("/invoice-generator", "Free invoice generator")],
+  },
+  {
+    slug: "profit-and-revenue-basics", category: "Accounting Basics", published: D,
+    title: "Profit and Revenue Basics for Business Owners",
+    description: "Revenue, cost of goods sold, gross profit, operating profit and net profit explained with a single worked example.",
+    intro: "Revenue and profit are often confused. Revenue is what customers pay you. Profit is what remains after costs. Understanding the layers between them tells you where money is made or lost.",
+    sections: [
+      { h2: "The ladder from revenue to net profit", ul: ["Revenue: total sales for the period", "Cost of goods sold (COGS): direct costs of what you sold", "Gross profit: revenue minus COGS", "Operating expenses: rent, salaries, software, marketing", "Operating profit: gross profit minus operating expenses", "Net profit: operating profit plus other income, minus interest and tax"] },
+      { h2: "Worked example", p: ["A studio has revenue of 100,000 and COGS of 40,000, so gross profit is 60,000 (60% gross margin). Operating expenses are 35,000, so operating profit is 25,000. After 1,000 other income and 5,000 tax, net profit is 21,000, a net margin of 21%."] },
+      { h2: "Margin versus markup", p: ["Margin is profit divided by revenue. Markup is profit divided by cost. A product costing 100 sold for 150 has a margin of 33.3% and a markup of 50%. Confusing them leads to underpricing."] },
+      { h2: "Why it matters", p: ["Revenue growth with shrinking margins can mean you are growing yourself into losses. Watching gross and net margin over time shows whether growth is healthy."] },
+    ],
+    conclusion: "Track revenue, gross profit and net profit separately. The profit and loss, margin and markup calculators let you test numbers quickly.",
+    references: [], related: [L("/tools/profit-and-loss-calculator", "Profit and loss calculator"), L("/tools/profit-margin-calculator", "Profit margin calculator"), L("/tools/markup-calculator", "Markup calculator")],
+  },
+  {
+    slug: "financial-record-keeping", category: "Business Finance", published: D,
+    title: "Financial Record Keeping for Small Businesses",
+    description: "What records to keep, how to organise them, and how long to think about keeping them, with a practical folder structure.",
+    intro: "Good records answer three questions quickly: what did we earn, what did we spend, and can we prove it? Organised records save time at tax season and protect you in disputes.",
+    sections: [
+      { h2: "What to keep", ul: ["Invoices you issued and credit notes", "Bills and receipts for expenses", "Bank and card statements", "Contracts and quotes", "Payroll and contractor records", "Tax filings and correspondence with tax authorities"] },
+      { h2: "A simple structure", ol: ["One top-level folder per year.", "Inside it: Sales, Expenses, Bank, Tax, Contracts.", "Name files consistently, for example 2026-03-14_Acme_INV-2026-009.pdf.", "Scan or photograph paper receipts the day you receive them."] },
+      { h2: "Reconcile monthly", p: ["Once a month, match your bank statement with your records. Every payment in should link to an invoice; every payment out should link to a receipt. Unmatched items are easy to resolve now and painful after a year."] },
+      { h2: "Retention", p: ["How long you must keep records varies by country and record type. Ask your accountant or check your tax authority’s guidance instead of relying on a general rule."] },
+      { h2: "Back up", p: ["Keep a second copy in a different location, such as cloud storage plus an external drive. Protect access with strong passwords."] },
+    ],
+    conclusion: "Consistent naming, a simple folder structure and a monthly reconciliation make records useful rather than a burden.",
+    references: [{ label: "U.S. Internal Revenue Service: Small business and self-employed resources", url: "https://www.irs.gov/businesses/small-businesses-self-employed" }],
+    related: [L("/blog/how-to-manage-business-expenses", "How to manage business expenses"), L("/blog/freelancer-bookkeeping-basics", "Freelancer bookkeeping basics")],
+  },
+  {
+    slug: "freelancer-bookkeeping-basics", category: "Freelancer Finance", published: D,
+    title: "Freelancer Bookkeeping Basics",
+    description: "A beginner-friendly bookkeeping routine for freelancers: income, expenses, tax set-aside and a monthly review.",
+    intro: "Bookkeeping means recording what comes in and goes out. For a freelancer it can be as simple as a spreadsheet and a monthly habit. The aim is to know your real income and to avoid a surprise at tax time.",
+    sections: [
+      { h2: "Open a separate account", p: ["Route business income and expenses through a separate bank account. It makes records cleaner and answers most questions without sorting personal spending."] },
+      { h2: "Record two lists", ul: ["Income: date, client, invoice number, amount, currency, date paid", "Expenses: date, vendor, category, amount, currency, receipt"] },
+      { h2: "Set money aside for tax", p: ["Freelancers usually pay tax on profit themselves. A common habit is to move a fixed percentage of each payment into a separate savings pot. The right percentage depends on your country and income, so ask an adviser for a starting figure."], h3: [
+        { title: "Example", p: "If your adviser suggests setting aside 25%, a 2,000 payment sends 500 to the tax pot immediately, leaving 1,500 to spend." }] },
+      { h2: "Monthly 30-minute review", ol: ["Reconcile the bank statement with your income and expense lists.", "Chase unpaid invoices.", "Total income minus expenses to see profit.", "Check the tax pot is on track."] },
+      { h2: "When to hire help", p: ["If you have employees, sales tax registration, multiple currencies in large volumes or complex deductions, an accountant usually pays for themselves."] },
+    ],
+    conclusion: "Separate accounts, two simple lists, a tax pot and a monthly review are enough to start. Use the hourly rate calculator to check that your prices cover expenses and tax.",
+    references: [], related: [L("/tools/hourly-rate-calculator", "Hourly rate calculator"), L("/blog/how-freelancers-manage-invoices", "How freelancers manage invoices"), L("/blog/financial-record-keeping", "Financial record keeping")],
+  },
+  {
+    slug: "common-invoicing-mistakes", category: "Invoicing Guides", published: D,
+    title: "Common Invoicing Mistakes and How to Avoid Them",
+    description: "Ten common invoicing mistakes that delay payment or cause disputes, each with a quick, practical fix and a pre-send checklist.",
+    intro: "Most late payments have a boring cause: the invoice was unclear, incomplete or sent to the wrong person. Here are the mistakes we see most often and how to fix them.",
+    sections: [
+      { h2: "Ten mistakes and fixes", ol: ["Missing or duplicate invoice numbers: use a sequential format and never reuse numbers.", "No due date: state a calendar date.", "Vague descriptions: name the deliverable, dates and quantities.", "Wrong customer details: confirm legal name, address and tax number before sending.", "Unclear currency: use the currency code.", "Math errors: use a calculator or tool that totals lines for you.", "No payment instructions: include how and where to pay.", "Sending to the wrong person: ask who handles supplier invoices and whether a purchase order number is required.", "Waiting to invoice: send as soon as work is delivered or the milestone is reached.", "No follow-up: set a reminder for the day after the due date."] },
+      { h2: "Example of a vague line", p: ["“Consulting – 500” invites questions. “Strategy workshop, 6 March 2026, 4 hours at 125 = 500” does not."] },
+      { h2: "Build a checklist", p: ["Before sending, check: number, dates, customer name, items, totals, currency, payment instructions, purchase order reference. Two minutes here saves days later."] },
+    ],
+    conclusion: "Clear, complete, prompt invoices get paid faster. Use the free invoice generator to see a clean layout with totals calculated for you.",
+    references: [], related: [L("/blog/invoice-payment-terms-explained", "Invoice payment terms explained"), L("/blog/invoice-numbering-best-practices", "Invoice numbering best practices"), L("/invoice-generator", "Free invoice generator")],
+  },
+  {
+    slug: "how-to-prepare-financial-reports", category: "Business Finance", published: D,
+    title: "How to Prepare Monthly Financial Reports",
+    description: "A step-by-step approach to a monthly management report: income, expenses, profit, receivables and cash.",
+    intro: "A monthly report turns scattered records into a one-page picture of the business. It is a management tool for decisions, not a certified financial statement. This guide shows what to include and how to produce it in about an hour.",
+    sections: [
+      { h2: "Before you start", ol: ["Reconcile your bank statement with your records.", "Make sure all invoices issued this month are logged.", "Make sure all receipts and bills are entered."] },
+      { h2: "What to include", ul: ["Revenue for the month and year to date", "Expenses by category", "Net profit and margin", "Outstanding invoices and how overdue they are", "Cash balance at month end", "Notable changes compared with last month"] },
+      { h2: "Worked example", p: ["Revenue 18,500; expenses 11,200 (payroll 7,000, software 900, marketing 1,600, other 1,700). Profit 7,300, a margin of 39.5%. Outstanding invoices 6,400, of which 2,100 is overdue by more than 30 days. The report’s action item: chase the 2,100."] },
+      { h2: "Make it useful", p: ["Compare to last month and to a budget. Write two or three sentences of commentary: what changed, why, and what you will do about it."] },
+      { h2: "Limits", p: ["Management reports are not audited. If you need statements for a lender, investor or tax authority, ask a qualified accountant."] },
+    ],
+    conclusion: "Reconcile, summarise, compare and comment. A consistent monthly report makes problems visible while they are still small.",
+    references: [], related: [L("/tools/profit-and-loss-calculator", "Profit and loss calculator"), L("/blog/cash-flow-management-for-small-businesses", "Cash flow management")],
+  },
+  {
+    slug: "how-to-manage-clients-and-invoices", category: "Small Business Finance", published: D,
+    title: "How to Manage Clients and Invoices Together",
+    description: "Keep client details, agreements and invoices connected so you always know what each client owes and how they pay.",
+    intro: "Invoices make more sense when you can see them alongside the client behind them. A simple client record helps you bill accurately, spot slow payers and keep relationships healthy.",
+    sections: [
+      { h2: "What to record for each client", ul: ["Legal name and billing address", "Contact person and an accounts email", "Tax or company number where relevant", "Preferred currency and payment method", "Agreed payment terms", "Purchase order requirements"] },
+      { h2: "Track balance and history", p: ["For each client, keep a list of invoices with status (draft, sent, paid, overdue) and total outstanding. A quick glance should answer: what do they owe, and how late are they?"] },
+      { h2: "Spot patterns", p: ["If one client regularly pays 20 days late, adjust: shorter terms, a deposit, or earlier reminders. If a client pays instantly, they may be worth prioritising."] },
+      { h2: "Example", p: ["Client A has three invoices: 1,000 paid, 1,500 sent and due in 5 days, 800 overdue by 12 days. Outstanding balance: 2,300, of which 800 needs a reminder today."] },
+      { h2: "Be professional when chasing", ol: ["Send a friendly reminder the day after the due date.", "Attach the invoice and repeat the amount and due date.", "Follow up by phone after a week.", "Pause new work if a large balance stays unpaid, according to your contract."] },
+    ],
+    conclusion: "Connect each invoice to a client record, track balances and act on patterns.",
+    references: [], related: [L("/online-invoice-software", "Online invoice generator"), L("/blog/invoice-payment-terms-explained", "Invoice payment terms explained"), L("/blog/how-freelancers-manage-invoices", "How freelancers manage invoices")],
+  },
+];
