@@ -18,6 +18,10 @@ export const metadata: Metadata = {
   openGraph: { siteName: siteConfig.name, type: "website" },
   // Search Console meta-tag verification; only rendered when you set the token (never invented).
   verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } : undefined,
+
+  other: {
+    "google-adsense-account": "ca-pub-6145547842489065",
+  },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };
 
